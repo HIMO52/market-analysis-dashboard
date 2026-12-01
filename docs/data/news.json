@@ -1,9 +1,101 @@
 [
   {
+    "title": "Treasury yields inch higher as investors await jobs data",
+    "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-01T08:56:44+00:00",
+    "related_tickers": [
+      "TLT"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+    "url": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-01T08:33:20+00:00",
+    "related_tickers": [],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+    "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-01T08:30:14+00:00",
+    "related_tickers": [
+      "XLC"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "South Korea exports more than double in November as chip shipments surge 265%",
+    "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-01T08:27:32+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+    "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-01T06:00:01+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Firm blamed for U.S. air-traffic stoppage last month points to router failure",
+    "url": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-01T05:50:51+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+    "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-01T05:07:54+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+    "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-01T04:06:48+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "China restricts exports of humanoid robots — and underlying tech",
+    "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-01T02:56:04+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+    "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-01T02:39:40+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
     "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
     "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
     "source": "CNBC Top News",
     "published_at": "2026-11-30T23:39:36+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
+    "url": "https://www.cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-11-30T23:27:29+00:00",
     "related_tickers": [],
     "importance": "LOW"
   },
@@ -161,98 +253,6 @@
     "url": "https://www.cnbc.com/2026/11/30/obamacare-aca-subsidies-democrats-trump-republicans-2027.html",
     "source": "CNBC Top News",
     "published_at": "2026-11-30T18:26:38+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
-    "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-11-30T17:37:30+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Don’t make yourself indispensable at work, says expert: You’ll ‘accidentally trap yourself’",
-    "url": "https://www.cnbc.com/make-it/2026/11/30/dont-make-yourself-indispensable-at-work-executive-coach.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-11-30T17:05:01+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-    "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-11-30T15:26:52+00:00",
-    "related_tickers": [
-      "XLF"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
-    "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-11-30T15:09:23+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "The workplace benefits Gen Z values more than older generations—'Pretty soon, they're going to be the managers in the room'",
-    "url": "https://www.cnbc.com/make-it/2026/11/30/gen-z-workplace-benefits-free-food-flexibility-mentorship.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-11-30T15:00:01+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Bill Ackman sees a ‘bull run’ to end 2026",
-    "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-11-30T13:39:19+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-    "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-11-30T13:35:59+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Medicare open enrollment ends Dec. 7. What to check before choosing a 2027 plan",
-    "url": "https://www.cnbc.com/2026/11/30/medicare-open-enrollment-2027-health-plans.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-11-30T13:15:01+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
-    "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-11-30T12:22:25+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
-    "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-11-30T11:06:32+00:00",
-    "related_tickers": [
-      "XLF"
-    ],
-    "importance": "HIGH"
-  },
-  {
-    "title": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
-    "url": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-11-30T11:00:01+00:00",
     "related_tickers": [],
     "importance": "LOW"
   }
