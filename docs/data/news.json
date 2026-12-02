@@ -1,5 +1,187 @@
 [
   {
+    "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+    "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-02T16:55:04+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+    "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-02T16:54:11+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Commerce Sec. Lutnick will sit for ‘transcribed interview’ before Senate banking on Dec. 17",
+    "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-02T16:53:20+00:00",
+    "related_tickers": [
+      "XLF"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer.",
+    "url": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-02T16:46:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Here's why apartment rents heated up during the slowest month of the year",
+    "url": "https://www.cnbc.com/2026/12/02/apartment-rent-november-2026.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-02T16:31:52+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Jim Cramer: This is the ultimate takeaway from Warren Buffett's investing legacy",
+    "url": "https://www.cnbc.com/investingclub/2026/12/02/jim-cramer-this-is-the-ultimate-takeaway-from-warren-buffetts-investing-legacy-.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-02T16:31:39+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+    "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-02T16:31:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+    "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-02T16:15:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
+    "url": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-02T16:00:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’",
+    "url": "https://www.cnbc.com/make-it/2026/12/02/warren-buffett-best-lessons-advice-wisdom.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-02T15:44:05+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'",
+    "url": "https://www.cnbc.com/2026/12/02/jpmorgans-chief-climate-advisor-on-extreme-weather-and-real-estate.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-02T15:40:20+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Private companies added 76,000 jobs in November, close to expectations",
+    "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-02T15:25:52+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+    "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-02T15:15:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "BlackRock unveils hybrid ETFs to expand access to private markets",
+    "url": "https://www.cnbc.com/2026/12/02/blackrock-exchange-traded-interval-fund.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-02T15:07:06+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+    "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-02T14:53:41+00:00",
+    "related_tickers": [
+      "SMH"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Macy's stock drops despite six straight quarters of comparable sales growth",
+    "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-02T14:47:50+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+    "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-02T14:43:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+    "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-02T14:40:14+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market",
+    "url": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-02T13:40:00+00:00",
+    "related_tickers": [
+      "SPY"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn’t going away.",
+    "url": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-02T13:27:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
+    "url": "https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-02T12:00:01+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+    "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-02T09:18:21+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
     "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
     "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
     "source": "CNBC Top News",
@@ -68,193 +250,5 @@
       "SMH"
     ],
     "importance": "LOW"
-  },
-  {
-    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-    "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-02T01:10:27+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Warren Buffett, the world’s best-known investor and former chairman of Berkshire Hathaway, dies at 96",
-    "url": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-02T01:07:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Corporate insiders are buying the dip again — and that’s a good sign for the stock market",
-    "url": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-02T01:00:00+00:00",
-    "related_tickers": [
-      "SPY"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
-    "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-02T00:42:10+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-    "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-02T00:30:00+00:00",
-    "related_tickers": [
-      "XLE",
-      "TLT",
-      "USO"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "My wealthy brother and I split a $6,000 bill 50/50 for our parents’ Christmas flights and hotel. Is that fair?",
-    "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-02T00:30:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-    "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-02T00:00:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
-    "url": "https://www.cnbc.com/2026/12/01/trump-account-invest-america-fund.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-01T23:49:38+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-    "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-01T23:45:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
-    "url": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-01T23:14:34+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
-    "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-01T23:04:20+00:00",
-    "related_tickers": [
-      "XLK"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
-    "url": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-01T22:55:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
-    "url": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-01T22:08:58+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
-    "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-01T22:03:00+00:00",
-    "related_tickers": [
-      "SMH"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
-    "url": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-01T21:58:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
-    "url": "https://www.cnbc.com/investingclub/2026/12/01/its-a-new-era-for-nvidia-as-jensen-huang-testifies-during-the-chipmakers-splashy-conference.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-01T21:55:56+00:00",
-    "related_tickers": [
-      "SMH"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
-    "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-01T21:33:05+00:00",
-    "related_tickers": [],
-    "importance": "HIGH"
-  },
-  {
-    "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
-    "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-01T19:57:38+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
-    "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-01T19:28:57+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Disney shares are nearing a once-improbable milestone",
-    "url": "https://www.cnbc.com/2026/12/01/disney-shares-are-nearing-a-once-improbable-milestone.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-01T19:27:27+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Salesforce options are doing something unusual ahead of earnings",
-    "url": "https://www.cnbc.com/2026/12/01/salesforce-options-are-doing-something-unusual-ahead-of-earnings.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-01T19:15:14+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
-    "url": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-01T18:37:32+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
   }
 ]
