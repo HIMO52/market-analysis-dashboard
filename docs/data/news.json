@@ -1,260 +1,257 @@
 [
   {
-    "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
-    "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T09:07:43+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
-    "url": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T06:57:20+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
-    "url": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T06:55:42+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
-    "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T06:50:38+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
-    "url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T06:19:31+00:00",
+    "title": "3 stocks of small-cap healthcare innovators selected by a five-star money manager",
+    "url": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-04T19:35:00+00:00",
     "related_tickers": [
-      "XLC"
+      "IWM",
+      "XLV"
     ],
     "importance": "LOW"
   },
   {
-    "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-    "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T06:03:37+00:00",
-    "related_tickers": [
-      "XLF"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-    "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T05:17:33+00:00",
+    "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+    "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-04T19:30:00+00:00",
     "related_tickers": [],
     "importance": "LOW"
   },
   {
-    "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
-    "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
+    "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+    "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-04T04:57:36+00:00",
+    "published_at": "2026-12-04T19:28:52+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+    "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T19:25:08+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
+    "url": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T19:19:38+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+    "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-04T19:15:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
+    "url": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T19:12:11+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus",
+    "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T19:08:29+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+    "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T19:08:18+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Potential government shutdown could derail holiday travel",
+    "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T18:59:00+00:00",
+    "related_tickers": [],
+    "importance": "HIGH"
+  },
+  {
+    "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+    "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T18:58:12+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Bitcoin faces a race against time to prepare for quantum threat",
+    "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T18:42:58+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Why has the stock market’s most famous predictor failed?",
+    "url": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-04T18:35:00+00:00",
     "related_tickers": [
       "SPY"
     ],
     "importance": "LOW"
   },
   {
-    "title": "Delta's Singapore return raises premium threat to Singapore Airlines, analysts say",
-    "url": "https://www.cnbc.com/2026/12/04/delta-singapore-airlines-premium-threat.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T04:14:50+00:00",
+    "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+    "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-04T18:33:00+00:00",
     "related_tickers": [
-      "JETS"
+      "TLT"
     ],
-    "importance": "LOW"
+    "importance": "HIGH"
   },
   {
-    "title": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
-    "url": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T02:48:30+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-    "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T02:13:48+00:00",
+    "title": "We have $4 million in a traditional 401(k) after 50 years of marriage. How can we avoid an astronomical tax bill?",
+    "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-04T18:30:00+00:00",
     "related_tickers": [],
     "importance": "LOW"
   },
   {
-    "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-    "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+    "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+    "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-04T01:57:58+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-    "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T01:49:17+00:00",
-    "related_tickers": [
-      "QQQ"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
-    "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T00:38:44+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
-    "url": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-03T23:12:17+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
-    "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-03T23:08:47+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-03T22:50:01+00:00",
+    "published_at": "2026-12-04T18:25:37+00:00",
     "related_tickers": [
       "TLT"
     ],
     "importance": "LOW"
   },
   {
-    "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
-    "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+    "title": "Connecticut attorney general asks Yale to disclose prediction market ties",
+    "url": "https://www.cnbc.com/2026/12/04/yale-university-asked-to-disclose-prediction-market-ties-.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-03T22:08:09+00:00",
+    "published_at": "2026-12-04T18:21:51+00:00",
     "related_tickers": [],
     "importance": "LOW"
   },
   {
-    "title": "Anthropic rises 8%, closing above $111.50 debut price",
-    "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-03T21:40:08+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-    "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-03T21:37:14+00:00",
-    "related_tickers": [],
-    "importance": "HIGH"
-  },
-  {
-    "title": "The big November jobs report will be released Friday. Here's what to expect",
-    "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-03T21:28:10+00:00",
-    "related_tickers": [],
-    "importance": "HIGH"
-  },
-  {
-    "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
-    "url": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-03T20:59:41+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
-    "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-03T20:55:47+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-    "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-03T20:49:14+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "How Warren Buffett’s stock-selection strategy can live forever",
-    "url": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
+    "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
+    "url": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-03T20:36:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know.",
-    "url": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-03T20:32:00+00:00",
+    "published_at": "2026-12-04T18:19:00+00:00",
     "related_tickers": [
-      "XLF"
+      "QQQ"
     ],
     "importance": "LOW"
   },
   {
-    "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
-    "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
+    "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+    "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-03T20:31:42+00:00",
+    "published_at": "2026-12-04T18:17:29+00:00",
     "related_tickers": [],
     "importance": "LOW"
   },
   {
-    "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
-    "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-03T20:11:59+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-    "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-03T20:04:53+00:00",
-    "related_tickers": [
-      "GLD"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
-    "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+    "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+    "url": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-03T19:57:00+00:00",
+    "published_at": "2026-12-04T18:16:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Where Jim Cramer stands on Nvidia after another brutal week",
+    "url": "https://www.cnbc.com/investingclub/2026/12/04/where-jim-cramer-stands-on-nvidia-after-another-brutal-week.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T18:09:52+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+    "url": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T17:53:54+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "This hedge-fund manager says these two stocks could be the real AI play",
+    "url": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-04T17:49:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "How cryptography guards what matters most: Visualization",
+    "url": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T17:38:35+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
+    "url": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T17:20:07+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
+    "url": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T17:00:01+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+    "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T16:50:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
+    "url": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T15:15:11+00:00",
     "related_tickers": [
-      "SPY"
+      "XLE"
     ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+    "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T15:02:30+00:00",
+    "related_tickers": [
+      "XLC"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
+    "url": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T14:00:32+00:00",
+    "related_tickers": [],
     "importance": "LOW"
   }
 ]
