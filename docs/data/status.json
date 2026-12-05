@@ -1,6 +1,6 @@
 {
   "market_data": {
-    "run_at": "2026-12-04T19:40:47.361007+00:00",
+    "run_at": "2026-12-05T02:59:20.690868+00:00",
     "source": "yfinance",
     "tickers": {
       "SPY": "OK",
@@ -26,7 +26,7 @@
     }
   },
   "news": {
-    "run_at": "2026-12-04T19:40:48.755277+00:00",
+    "run_at": "2026-12-05T02:59:21.609689+00:00",
     "sources": {
       "CNBC Top News": "OK",
       "MarketWatch Top Stories": "OK",

@@ -1,5 +1,106 @@
 [
   {
+    "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+    "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-05T02:02:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
+    "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-05T01:27:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+    "url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-04T23:38:00+00:00",
+    "related_tickers": [
+      "SPY",
+      "XLV"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+    "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-04T23:07:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+    "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-04T23:00:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+    "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T22:49:55+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+    "url": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T21:24:04+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+    "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T21:11:46+00:00",
+    "related_tickers": [
+      "TLT"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
+    "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T21:05:59+00:00",
+    "related_tickers": [],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+    "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T20:51:32+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
+    "url": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T19:53:37+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+    "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-04T19:49:21+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
     "title": "3 stocks of small-cap healthcare innovators selected by a five-star money manager",
     "url": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -152,106 +253,6 @@
     "related_tickers": [
       "QQQ"
     ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-    "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T18:17:29+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-    "url": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-04T18:16:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Where Jim Cramer stands on Nvidia after another brutal week",
-    "url": "https://www.cnbc.com/investingclub/2026/12/04/where-jim-cramer-stands-on-nvidia-after-another-brutal-week.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T18:09:52+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
-    "url": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T17:53:54+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "This hedge-fund manager says these two stocks could be the real AI play",
-    "url": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-04T17:49:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "How cryptography guards what matters most: Visualization",
-    "url": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T17:38:35+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
-    "url": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T17:20:07+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
-    "url": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T17:00:01+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-    "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T16:50:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
-    "url": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T15:15:11+00:00",
-    "related_tickers": [
-      "XLE"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
-    "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T15:02:30+00:00",
-    "related_tickers": [
-      "XLC"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
-    "url": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-04T14:00:32+00:00",
-    "related_tickers": [],
     "importance": "LOW"
   }
 ]
