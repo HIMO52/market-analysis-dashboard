@@ -1,5 +1,95 @@
 [
   {
+    "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+    "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-08T06:31:53+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
+    "url": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-08T06:00:01+00:00",
+    "related_tickers": [
+      "XLF"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+    "url": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-08T04:48:03+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "China’s November import growth hit five-year high, outpacing exports for second month",
+    "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-08T04:22:53+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
+    "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-08T04:08:35+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Australia charges man who allegedly hired private investigator to spy for China",
+    "url": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-08T04:02:20+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "U.S. State Department payment system hacked, shut down: NBC",
+    "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-08T02:33:29+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+    "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-08T02:14:58+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
+    "url": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-08T01:46:07+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
+    "url": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-08T00:55:47+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+    "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-08T00:38:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
     "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
     "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
     "source": "CNBC Top News",
@@ -20,6 +110,14 @@
     "url": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
     "source": "CNBC Top News",
     "published_at": "2026-12-07T23:43:32+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+    "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-07T23:29:43+00:00",
     "related_tickers": [],
     "importance": "LOW"
   },
@@ -150,106 +248,6 @@
     "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
     "source": "CNBC Top News",
     "published_at": "2026-12-07T20:14:20+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Bitcoin volatility surpasses FTX collapse turmoil",
-    "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-07T19:53:26+00:00",
-    "related_tickers": [
-      "XLE"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
-    "url": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-07T19:47:37+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
-    "url": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-07T19:34:54+00:00",
-    "related_tickers": [],
-    "importance": "HIGH"
-  },
-  {
-    "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
-    "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-07T19:34:51+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
-    "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-07T18:39:32+00:00",
-    "related_tickers": [
-      "TLT"
-    ],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-    "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-07T17:25:28+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "New York Times to acquire film review platform Letterboxd",
-    "url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-07T17:15:51+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
-    "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-07T16:36:35+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "DOJ investigates Alice Huang over potential foreign agent violations, CBS says",
-    "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-07T16:00:18+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
-    "url": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-07T15:55:38+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Michael Jordan donates $20 million to NBA Players Legacy Fund",
-    "url": "https://www.cnbc.com/2026/12/07/michael-jordan-donates-20-million-to-nba-players-legacy-fund-.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-07T15:52:45+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "New York City Council to consider prediction market bills at Dec. 14 hearing",
-    "url": "https://www.cnbc.com/2026/12/07/prediction-markets-regulation-kalshi.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-07T15:32:15+00:00",
     "related_tickers": [],
     "importance": "LOW"
   }
