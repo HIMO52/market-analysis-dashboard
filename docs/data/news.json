@@ -1,5 +1,105 @@
 [
   {
+    "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+    "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T04:59:38+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+    "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T04:12:45+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+    "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T03:58:35+00:00",
+    "related_tickers": [],
+    "importance": "HIGH"
+  },
+  {
+    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+    "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T03:01:08+00:00",
+    "related_tickers": [
+      "TLT"
+    ],
+    "importance": "HIGH"
+  },
+  {
+    "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+    "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T02:19:47+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+    "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T00:43:18+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+    "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-09T00:31:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+    "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-08T23:58:53+00:00",
+    "related_tickers": [
+      "XLC"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+    "url": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-08T23:15:00+00:00",
+    "related_tickers": [],
+    "importance": "HIGH"
+  },
+  {
+    "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+    "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-08T22:56:25+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+    "url": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-08T22:26:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
+    "url": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-08T22:24:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
     "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
     "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -148,112 +248,6 @@
     "source": "CNBC Top News",
     "published_at": "2026-12-08T19:50:30+00:00",
     "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Trump failed to stop rising trade deficits — but there’s a big silver lining for the U.S. economy",
-    "url": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-08T19:43:00+00:00",
-    "related_tickers": [
-      "SLV"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Amazon testing four-legged delivery robots in Austin",
-    "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T19:33:16+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
-    "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-08T19:12:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-    "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T17:13:26+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
-    "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T16:58:06+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-    "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T16:48:19+00:00",
-    "related_tickers": [
-      "SPY"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
-    "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T16:27:27+00:00",
-    "related_tickers": [
-      "TLT"
-    ],
-    "importance": "HIGH"
-  },
-  {
-    "title": "Peterson: Why this could be the last boring Fed meeting",
-    "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T16:05:05+00:00",
-    "related_tickers": [
-      "TLT"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
-    "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T15:48:48+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
-    "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T15:27:32+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "How automating retirement savings can help you stay on track: It's like a 'cheat code,' says CFP",
-    "url": "https://www.cnbc.com/make-it/2026/12/08/how-automating-retirement-savings-can-help-you-stay-on-track.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T15:15:01+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-    "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T14:32:57+00:00",
-    "related_tickers": [
-      "TLT"
-    ],
     "importance": "LOW"
   }
 ]
