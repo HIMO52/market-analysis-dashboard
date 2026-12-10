@@ -1,252 +1,261 @@
 [
   {
+    "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+    "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-10T00:25:35+00:00",
+    "related_tickers": [],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "Senate stumbles on funding proposal, as shutdown looms",
+    "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-10T00:08:43+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+    "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T23:53:13+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Baseball super-agent Scott Boras: It's good business when major market teams acquire star players",
+    "url": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T23:44:08+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "House advances bill to curb congressional stock trading, with few legislative days left",
+    "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T23:24:29+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+    "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T23:24:09+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
+    "url": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T23:17:22+00:00",
+    "related_tickers": [
+      "TLT"
+    ],
+    "importance": "HIGH"
+  },
+  {
+    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+    "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T23:12:12+00:00",
+    "related_tickers": [],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+    "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T22:59:12+00:00",
+    "related_tickers": [
+      "SPY"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+    "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T22:35:23+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+    "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T22:31:06+00:00",
+    "related_tickers": [
+      "TLT"
+    ],
+    "importance": "HIGH"
+  },
+  {
+    "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T22:10:57+00:00",
+    "related_tickers": [
+      "TLT"
+    ],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "Principal outage: What to know as some customers can't access funds",
+    "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T22:06:30+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "How Lowe's plans to gain more market share in a slow housing market",
+    "url": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T22:00:43+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+    "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T21:40:03+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+    "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T21:38:45+00:00",
+    "related_tickers": [],
+    "importance": "HIGH"
+  },
+  {
+    "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
+    "url": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T21:17:47+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+    "url": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T20:29:48+00:00",
+    "related_tickers": [
+      "TLT"
+    ],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+    "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T20:26:38+00:00",
+    "related_tickers": [
+      "XLE"
+    ],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+    "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T20:15:16+00:00",
+    "related_tickers": [
+      "TLT"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
+    "url": "https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T20:11:45+00:00",
+    "related_tickers": [
+      "TLT"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+    "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T20:10:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+    "url": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T19:41:29+00:00",
+    "related_tickers": [
+      "TLT"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+    "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T19:05:14+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+    "url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T18:46:44+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
+    "url": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T17:22:45+00:00",
+    "related_tickers": [
+      "JETS"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "November home sales plunge nearly 15%, even as prices finally fall",
+    "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T15:58:44+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+    "url": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T14:31:10+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+    "url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-09T14:24:02+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
     "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
     "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
     "source": "CNBC Top News",
     "published_at": "2026-12-09T04:59:38+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
-    "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-09T04:12:45+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-    "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-09T03:58:35+00:00",
-    "related_tickers": [],
-    "importance": "HIGH"
-  },
-  {
-    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-    "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-09T03:01:08+00:00",
-    "related_tickers": [
-      "TLT"
-    ],
-    "importance": "HIGH"
-  },
-  {
-    "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-    "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-09T02:19:47+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-    "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-09T00:43:18+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-    "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-09T00:31:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-    "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T23:58:53+00:00",
-    "related_tickers": [
-      "XLC"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
-    "url": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-08T23:15:00+00:00",
-    "related_tickers": [],
-    "importance": "HIGH"
-  },
-  {
-    "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
-    "url": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T22:56:25+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
-    "url": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-08T22:26:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
-    "url": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-08T22:24:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
-    "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-08T22:16:00+00:00",
-    "related_tickers": [
-      "SPY",
-      "QQQ"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
-    "url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-08T22:06:00+00:00",
-    "related_tickers": [
-      "TLT"
-    ],
-    "importance": "HIGH"
-  },
-  {
-    "title": "Lululemon says it will exit footwear category, reports declining sales",
-    "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T22:01:48+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Lululemon has gotten off to a tough start this holiday season",
-    "url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-08T22:00:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Has inflation peaked? This bond giant says yes.",
-    "url": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-08T21:56:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-    "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T21:54:50+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
-    "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T21:49:12+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Congress scrambles to avoid government shutdown looming days away",
-    "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T21:38:30+00:00",
-    "related_tickers": [],
-    "importance": "HIGH"
-  },
-  {
-    "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-    "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-08T21:30:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
-    "url": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-08T20:40:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-    "url": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T20:29:54+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
-    "url": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T20:26:50+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
-    "url": "https://www.cnbc.com/make-it/2026/12/08/how-much-spend-on-hobbies-budget.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T20:00:01+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
-    "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T19:59:07+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-    "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-08T19:56:00+00:00",
-    "related_tickers": [
-      "SMH"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "White House communications director Steven Cheung to step down",
-    "url": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T19:52:18+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-    "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T19:52:12+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "NYC pied-à-terre tax: The biggest bills and taxpayers",
-    "url": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-08T19:50:30+00:00",
     "related_tickers": [],
     "importance": "LOW"
   }
