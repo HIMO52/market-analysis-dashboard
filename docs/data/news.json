@@ -1,5 +1,104 @@
 [
   {
+    "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+    "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-11T10:47:00+00:00",
+    "related_tickers": [
+      "SPY"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+    "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-11T10:43:59+00:00",
+    "related_tickers": [
+      "XLE",
+      "USO"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+    "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-11T10:32:28+00:00",
+    "related_tickers": [
+      "XLE"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Chris Pratt and Katherine Schwarzenegger sell Pacific Palisades mansion for $17 million",
+    "url": "https://www.marketwatch.com/story/chris-pratt-and-katherine-schwarzenegger-sell-pacific-palisades-mansion-for-17-million-920d8825?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-11T10:02:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+    "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-11T10:00:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+    "url": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-11T09:32:00+00:00",
+    "related_tickers": [
+      "XLF"
+    ],
+    "importance": "HIGH"
+  },
+  {
+    "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+    "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-11T09:00:01+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+    "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-11T07:26:54+00:00",
+    "related_tickers": [],
+    "importance": "HIGH"
+  },
+  {
+    "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+    "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-11T07:02:01+00:00",
+    "related_tickers": [
+      "SPY"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+    "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-11T06:02:14+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+    "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-11T06:00:01+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
     "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
     "url": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
     "source": "CNBC Top News",
@@ -138,115 +237,19 @@
     "importance": "LOW"
   },
   {
+    "title": "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
+    "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-10T21:03:54+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
     "title": "Michigan auto industry under pressure from China, Southern states",
     "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
     "source": "CNBC Top News",
     "published_at": "2026-12-10T21:00:01+00:00",
     "related_tickers": [],
     "importance": "LOW"
-  },
-  {
-    "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-    "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-10T20:59:16+00:00",
-    "related_tickers": [
-      "SPY",
-      "QQQ"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now",
-    "url": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-10T20:58:39+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
-    "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-10T20:48:22+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Art Basel Miami Beach sales signal a top-heavy art market",
-    "url": "https://www.cnbc.com/2026/12/10/art-basel-miami-beach-sales-signal-a-top-heavy-art-market.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-10T20:00:01+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-    "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-10T19:51:51+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
-    "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-10T19:47:19+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
-    "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-10T19:35:59+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Here's the inflation breakdown for November 2026 — in one chart",
-    "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-10T19:05:08+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-    "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-10T18:22:39+00:00",
-    "related_tickers": [
-      "XLF",
-      "TLT"
-    ],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
-    "url": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-10T17:43:33+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Nvidia’s China problem: A map through the indictments",
-    "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-10T17:31:32+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-    "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-10T17:06:47+00:00",
-    "related_tickers": [
-      "TLT"
-    ],
-    "importance": "HIGH"
   }
 ]
