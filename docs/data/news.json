@@ -1,254 +1,252 @@
 [
   {
-    "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
-    "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+    "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
+    "url": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-10T09:51:53+00:00",
+    "published_at": "2026-12-11T01:16:12+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
+    "url": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-11T00:56:16+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+    "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-11T00:22:24+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
+    "url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-11T00:16:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Cramer's lightning round: Buy Nextpower",
+    "url": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-10T23:50:58+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
+    "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-10T23:43:37+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+    "url": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-10T23:32:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+    "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-10T23:09:59+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+    "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-10T22:57:36+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+    "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-10T22:53:34+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+    "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-10T22:41:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+    "url": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-10T22:26:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+    "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-10T22:25:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "These investors didn’t blink when their retirement accounts fell 30%",
+    "url": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-10T22:13:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+    "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-10T21:39:00+00:00",
     "related_tickers": [
-      "GLD"
+      "TLT"
     ],
     "importance": "LOW"
   },
   {
-    "title": "Broadcom’s stock rises as the chip maker expects revenue to double — as analyst says SpaceX is mystery client",
-    "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-10T09:28:00+00:00",
+    "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+    "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-10T21:36:33+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+    "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-10T21:12:47+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Michigan auto industry under pressure from China, Southern states",
+    "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-10T21:00:01+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+    "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-10T20:59:16+00:00",
     "related_tickers": [
-      "SMH"
+      "SPY",
+      "QQQ"
     ],
     "importance": "LOW"
   },
   {
-    "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
-    "url": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
+    "title": "A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now",
+    "url": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-10T09:16:23+00:00",
+    "published_at": "2026-12-10T20:58:39+00:00",
     "related_tickers": [],
     "importance": "LOW"
   },
   {
-    "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
-    "url": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
+    "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+    "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-10T07:55:47+00:00",
+    "published_at": "2026-12-10T20:48:22+00:00",
+    "related_tickers": [],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "Art Basel Miami Beach sales signal a top-heavy art market",
+    "url": "https://www.cnbc.com/2026/12/10/art-basel-miami-beach-sales-signal-a-top-heavy-art-market.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-10T20:00:01+00:00",
     "related_tickers": [],
     "importance": "LOW"
   },
   {
-    "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-    "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+    "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+    "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-10T07:24:51+00:00",
+    "published_at": "2026-12-10T19:51:51+00:00",
     "related_tickers": [],
     "importance": "LOW"
   },
   {
-    "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
-    "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+    "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+    "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-10T07:18:01+00:00",
+    "published_at": "2026-12-10T19:47:19+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+    "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-10T19:35:59+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Here's the inflation breakdown for November 2026 — in one chart",
+    "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-10T19:05:08+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+    "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-10T18:22:39+00:00",
     "related_tickers": [
-      "SMH"
+      "XLF",
+      "TLT"
     ],
     "importance": "MEDIUM"
   },
   {
-    "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
-    "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
+    "title": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
+    "url": "https://www.cnbc.com/2026/12/10/sullivan-power-insider-four-power-ai-stocks.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-10T06:34:35+00:00",
+    "published_at": "2026-12-10T17:43:33+00:00",
     "related_tickers": [],
     "importance": "LOW"
   },
   {
-    "title": "TSMC’s November sales jump as AI chip demand stays strong",
-    "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+    "title": "Nvidia’s China problem: A map through the indictments",
+    "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-10T05:56:26+00:00",
+    "published_at": "2026-12-10T17:31:32+00:00",
     "related_tickers": [],
     "importance": "LOW"
   },
   {
-    "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
-    "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+    "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+    "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-10T05:47:09+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
-    "url": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-10T04:38:54+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
-    "url": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-10T03:25:23+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-    "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-10T03:13:46+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-    "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-10T01:45:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-    "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-10T01:05:00+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
-    "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-10T01:03:00+00:00",
-    "related_tickers": [
-      "XLK"
-    ],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-    "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-10T00:25:35+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
-    "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-10T00:19:35+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Senate stumbles on funding proposal, as shutdown looms",
-    "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-10T00:08:43+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-    "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-09T23:53:13+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Baseball super-agent Scott Boras: It's good business when major market teams acquire star players",
-    "url": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-09T23:44:08+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "House advances bill to curb congressional stock trading, with few legislative days left",
-    "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-09T23:24:29+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-    "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-09T23:24:09+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
-    "url": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-09T23:24:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
-    "url": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-09T23:17:22+00:00",
+    "published_at": "2026-12-10T17:06:47+00:00",
     "related_tickers": [
       "TLT"
     ],
     "importance": "HIGH"
-  },
-  {
-    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-    "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-09T23:12:12+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-    "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-09T22:59:12+00:00",
-    "related_tickers": [
-      "SPY"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
-    "url": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-09T22:52:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
-    "url": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-09T22:38:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-    "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-09T22:35:23+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
-    "url": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-09T22:33:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
   }
 ]
