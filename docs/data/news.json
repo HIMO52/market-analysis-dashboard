@@ -1,5 +1,21 @@
 [
   {
+    "title": "A pro-business mayor is shaking up France’s presidential race",
+    "url": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-12T11:17:34+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+    "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-12T06:00:01+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
     "title": "Senate passes funding bill, averting government shutdown with hours to spare",
     "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
     "source": "CNBC Top News",
@@ -234,23 +250,5 @@
     "published_at": "2026-12-11T12:59:15+00:00",
     "related_tickers": [],
     "importance": "LOW"
-  },
-  {
-    "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-    "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T12:42:27+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
-    "url": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T12:03:29+00:00",
-    "related_tickers": [
-      "TLT"
-    ],
-    "importance": "MEDIUM"
   }
 ]
