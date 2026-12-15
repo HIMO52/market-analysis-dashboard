@@ -1,253 +1,247 @@
 [
   {
-    "title": "A pro-business mayor is shaking up France’s presidential race",
-    "url": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+    "title": "Treasury yields steady as traders brace for wholesale inflation data",
+    "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-12T11:17:34+00:00",
+    "published_at": "2026-12-15T07:26:04+00:00",
+    "related_tickers": [
+      "TLT"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+    "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-15T05:37:05+00:00",
     "related_tickers": [],
     "importance": "LOW"
   },
   {
-    "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
-    "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+    "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+    "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-12T06:00:01+00:00",
+    "published_at": "2026-12-15T05:34:32+00:00",
     "related_tickers": [],
     "importance": "LOW"
   },
   {
-    "title": "Senate passes funding bill, averting government shutdown with hours to spare",
-    "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+    "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+    "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-12T02:05:02+00:00",
-    "related_tickers": [],
-    "importance": "HIGH"
-  },
-  {
-    "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-    "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-12T02:01:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-    "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-12T01:02:00+00:00",
+    "published_at": "2026-12-15T05:03:54+00:00",
     "related_tickers": [],
     "importance": "MEDIUM"
   },
   {
-    "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-    "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+    "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+    "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-12T00:45:12+00:00",
+    "published_at": "2026-12-15T04:43:03+00:00",
     "related_tickers": [],
     "importance": "LOW"
   },
   {
-    "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-    "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+    "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+    "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-11T23:39:15+00:00",
+    "published_at": "2026-12-15T03:30:00+00:00",
     "related_tickers": [],
     "importance": "LOW"
   },
   {
-    "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-    "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+    "title": "Read the email threatening to end the Lakers' TV deal",
+    "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-15T03:17:51+00:00",
+    "related_tickers": [],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+    "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-11T22:33:00+00:00",
-    "related_tickers": [
-      "SPY"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-    "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T22:29:18+00:00",
+    "published_at": "2026-12-15T02:15:00+00:00",
     "related_tickers": [],
     "importance": "LOW"
   },
   {
-    "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-    "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+    "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+    "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-11T22:27:00+00:00",
-    "related_tickers": [
-      "SMH"
-    ],
+    "published_at": "2026-12-15T01:15:00+00:00",
+    "related_tickers": [],
     "importance": "LOW"
   },
   {
-    "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-    "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+    "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+    "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-11T22:08:00+00:00",
-    "related_tickers": [
-      "SPY"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-    "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T21:43:24+00:00",
+    "published_at": "2026-12-15T01:00:00+00:00",
     "related_tickers": [],
     "importance": "LOW"
   },
   {
-    "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-    "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+    "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
+    "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-11T21:41:41+00:00",
+    "published_at": "2026-12-15T00:30:14+00:00",
     "related_tickers": [],
     "importance": "LOW"
   },
   {
-    "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-    "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+    "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
+    "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-11T21:41:00+00:00",
+    "published_at": "2026-12-15T00:07:00+00:00",
+    "related_tickers": [],
+    "importance": "HIGH"
+  },
+  {
+    "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+    "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-14T23:51:05+00:00",
+    "related_tickers": [],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+    "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-14T23:29:10+00:00",
     "related_tickers": [
-      "TLT"
+      "XLC"
+    ],
+    "importance": "HIGH"
+  },
+  {
+    "title": "Judge dismisses criminal leak case against James Comey",
+    "url": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-14T22:42:01+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+    "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-14T22:27:41+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
+    "url": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-14T22:12:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Why this stock-market correction still hasn’t hit bottom",
+    "url": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-14T21:59:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+    "url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-14T21:52:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
+    "url": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-14T21:39:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+    "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-14T21:30:00+00:00",
+    "related_tickers": [],
+    "importance": "HIGH"
+  },
+  {
+    "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
+    "url": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-14T21:28:44+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+    "url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-14T21:25:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+    "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-14T21:18:33+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
+    "url": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-14T21:13:44+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Should you skip your employer's 401(k)? Here's what financial planners say",
+    "url": "https://www.cnbc.com/make-it/2026/12/14/should-you-contribute-to-your-employers-401k.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-14T21:13:38+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+    "url": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-14T20:12:53+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+    "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-14T20:12:47+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+    "url": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-14T19:47:54+00:00",
+    "related_tickers": [
+      "XLI"
     ],
     "importance": "LOW"
   },
   {
-    "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-    "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+    "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+    "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
     "source": "CNBC Top News",
-    "published_at": "2026-12-11T20:37:45+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-    "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T20:23:20+00:00",
-    "related_tickers": [
-      "XLE"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-    "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T19:52:02+00:00",
-    "related_tickers": [
-      "TLT"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-    "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T19:25:30+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Meta soars in a tough week for the market. What's going right there",
-    "url": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T19:23:22+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
-    "url": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T19:21:19+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-    "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T19:00:01+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
-    "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T18:05:32+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Lisa Cook lawyer questions DOJ's role in Trump committee's hearing",
-    "url": "https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T17:46:22+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "The CoreWeave panic is overdone. Here's why",
-    "url": "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T17:21:08+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
-    "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T17:05:55+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Is it rude to skip your work holiday party? Etiquette experts say it’s ‘mandatory fun’",
-    "url": "https://www.cnbc.com/make-it/2026/12/11/skip-company-holiday-party-etiquette.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T16:45:01+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-    "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T15:29:07+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
-    "url": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T15:18:52+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Who is Gadi Eisenkot, Israel’s new prime minister?",
-    "url": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T14:28:19+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-    "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-11T12:59:15+00:00",
+    "published_at": "2026-12-14T19:41:38+00:00",
     "related_tickers": [],
     "importance": "LOW"
   }
