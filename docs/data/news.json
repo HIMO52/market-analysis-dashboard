@@ -1,5 +1,46 @@
 [
   {
+    "title": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
+    "url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-16T09:23:00+00:00",
+    "related_tickers": [
+      "XLF",
+      "TLT",
+      "GLD"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+    "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-16T07:58:06+00:00",
+    "related_tickers": [
+      "SMH"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+    "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-16T07:34:44+00:00",
+    "related_tickers": [
+      "XLY",
+      "TLT"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
+    "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-16T07:26:47+00:00",
+    "related_tickers": [],
+    "importance": "MEDIUM"
+  },
+  {
     "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
     "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
     "source": "CNBC Top News",
@@ -218,38 +259,6 @@
     "url": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
     "source": "CNBC Top News",
     "published_at": "2026-12-15T16:53:22+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
-    "url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-15T16:13:49+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
-    "url": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-15T15:28:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-    "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-15T15:24:59+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-    "url": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-15T15:23:46+00:00",
     "related_tickers": [],
     "importance": "MEDIUM"
   }
