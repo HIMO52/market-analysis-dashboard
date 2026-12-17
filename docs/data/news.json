@@ -1,5 +1,178 @@
 [
   {
+    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+    "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T01:39:29+00:00",
+    "related_tickers": [
+      "TLT"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+    "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T01:34:16+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+    "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T01:22:57+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+    "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T01:16:01+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+    "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-17T01:15:00+00:00",
+    "related_tickers": [],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+    "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T01:14:18+00:00",
+    "related_tickers": [
+      "JETS"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+    "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T00:52:38+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+    "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T00:01:01+00:00",
+    "related_tickers": [
+      "XLF",
+      "TLT"
+    ],
+    "importance": "HIGH"
+  },
+  {
+    "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+    "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-16T23:27:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+    "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-16T23:18:14+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+    "url": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-16T23:14:02+00:00",
+    "related_tickers": [
+      "SPY"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+    "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-16T22:48:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+    "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-16T22:46:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+    "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-16T22:45:46+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+    "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-16T22:11:21+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+    "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-16T21:54:00+00:00",
+    "related_tickers": [
+      "SPY"
+    ],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+    "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-16T21:41:00+00:00",
+    "related_tickers": [
+      "SPY"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
+    "url": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-16T21:15:47+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+    "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-16T21:13:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
+    "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-16T21:00:15+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
     "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
     "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
     "source": "CNBC Top News",
@@ -80,172 +253,6 @@
     "url": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
     "published_at": "2026-12-16T19:12:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Here’s how to get your spark back at work",
-    "url": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-16T19:04:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
-    "url": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-16T19:02:28+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Bond-market warnings about an economic slowdown are growing louder by the day",
-    "url": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-16T18:49:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
-    "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-16T18:35:10+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
-    "url": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-16T18:30:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
-    "url": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-16T18:19:10+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Don’t blame your doctor for being burned out and distracted. Take these steps instead to make sure you’re heard.",
-    "url": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-16T18:19:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Use 5 phrases to respond to family 'guilt traps' during the holidays—without causing a fight, says Harvard-trained psychologist",
-    "url": "https://www.cnbc.com/make-it/2026/12/16/holiday-family-guilt-trips-boundary-phrases.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-16T18:15:01+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
-    "url": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-16T18:15:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "How AI helped us plan a trip to Italy on our Social Security budget — and save hundreds of dollars",
-    "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-16T18:04:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-    "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-16T18:01:41+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
-    "url": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-16T17:57:28+00:00",
-    "related_tickers": [
-      "JETS"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-    "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-16T17:52:01+00:00",
-    "related_tickers": [
-      "SMH"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Software stocks could stage a comeback next year — and these 6 were just named top picks",
-    "url": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-16T17:35:00+00:00",
-    "related_tickers": [
-      "XLK"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-    "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-16T17:18:16+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Defuse a tense work conversation in just 5 words, says expert: It makes people ‘less defensive’",
-    "url": "https://www.cnbc.com/make-it/2026/12/16/phrase-tense-conversations-at-work.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-16T17:05:01+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-    "url": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-16T16:59:29+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Apple announces $8.5 billion deal with Micron for memory",
-    "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-16T16:42:26+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-    "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-16T16:39:42+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "WNBA MVP A'ja Wilson says the league needs a ‘player-first’ commissioner",
-    "url": "https://www.cnbc.com/2026/12/16/wnba-mvp-aja-wilson-says-league-needs-a-player-first-commissioner.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-16T16:04:56+00:00",
     "related_tickers": [],
     "importance": "LOW"
   }
