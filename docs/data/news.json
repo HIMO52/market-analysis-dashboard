@@ -1,5 +1,169 @@
 [
   {
+    "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+    "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-18T00:34:00+00:00",
+    "related_tickers": [],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+    "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-18T00:00:10+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+    "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T23:33:36+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+    "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T23:21:06+00:00",
+    "related_tickers": [],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+    "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-17T23:18:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+    "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T23:15:50+00:00",
+    "related_tickers": [
+      "SPY"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+    "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T23:15:12+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
+    "url": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-17T23:11:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+    "url": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-17T23:07:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+    "url": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T22:55:07+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
+    "url": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-17T22:51:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+    "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-17T22:27:00+00:00",
+    "related_tickers": [
+      "SPY"
+    ],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+    "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T21:40:31+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+    "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T21:15:30+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
+    "url": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T21:14:42+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+    "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T20:54:19+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+    "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T19:53:03+00:00",
+    "related_tickers": [],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "Nvidia options did something interesting during Lutnick's testimony",
+    "url": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T19:19:18+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
+    "url": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T18:10:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+    "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-17T18:01:52+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
     "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
     "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
     "source": "CNBC Top News",
@@ -82,176 +246,6 @@
     "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
     "source": "CNBC Top News",
     "published_at": "2026-12-17T16:17:21+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
-    "url": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-17T16:11:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-    "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-17T16:04:38+00:00",
-    "related_tickers": [
-      "XLE",
-      "USO"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "We're adding to our position in a consumer stock that's out of favor",
-    "url": "https://www.cnbc.com/investingclub/2026/12/17/were-adding-to-our-position-in-a-consumer-stock-thats-out-of-favor-.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-17T16:04:24+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
-    "url": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-17T16:00:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-    "url": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-17T15:57:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
-    "url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-17T15:47:00+00:00",
-    "related_tickers": [
-      "SMH"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return",
-    "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-17T15:35:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-    "url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-17T15:10:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-    "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-17T15:09:51+00:00",
-    "related_tickers": [
-      "XLF",
-      "TLT"
-    ],
-    "importance": "HIGH"
-  },
-  {
-    "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-    "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-17T15:08:21+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-    "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-17T15:08:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-    "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-17T15:04:28+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
-    "url": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-17T14:46:22+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "New York City Council votes on delivery bill Amazon has fought for months",
-    "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-17T14:39:23+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-    "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-17T14:30:01+00:00",
-    "related_tickers": [
-      "XLF"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
-    "url": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-17T14:25:44+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "The VIP events topping the calendar for the ultra-wealthy in 2027",
-    "url": "https://www.cnbc.com/2026/12/17/the-vip-events-topping-the-calendar-for-the-ultra-wealthy-in-2027.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-17T14:11:33+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Proptech funding falls in 2026, but construction is a clear winner",
-    "url": "https://www.cnbc.com/2026/12/17/proptech-funding-falls-in-2026-but-construction-is-a-clear-winner.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-17T14:04:29+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
-    "url": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-17T12:55:01+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
-    "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-17T12:17:23+00:00",
     "related_tickers": [],
     "importance": "LOW"
   }
