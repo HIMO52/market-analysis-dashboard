@@ -1,5 +1,97 @@
 [
   {
+    "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+    "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-22T02:43:08+00:00",
+    "related_tickers": [],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+    "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-22T02:40:23+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+    "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-22T01:14:14+00:00",
+    "related_tickers": [],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+    "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-21T23:45:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+    "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-21T23:37:11+00:00",
+    "related_tickers": [],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+    "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-21T23:25:01+00:00",
+    "related_tickers": [
+      "SPY"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+    "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-21T23:25:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
+    "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-21T22:47:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+    "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-21T22:07:00+00:00",
+    "related_tickers": [
+      "SMH"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
+    "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-21T21:47:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
+    "url": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-21T21:32:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
     "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
     "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
     "source": "CNBC Top News",
@@ -155,98 +247,6 @@
     "url": "https://www.cnbc.com/2026/12/21/sothebys-christies-post-record-2026-sales-as-collectibles-surge.html",
     "source": "CNBC Top News",
     "published_at": "2026-12-21T17:51:04+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Capital One to buy Cars.com for about $993 million",
-    "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-21T16:36:03+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-    "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-21T16:02:38+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-    "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-21T15:53:48+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-    "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-21T15:09:00+00:00",
-    "related_tickers": [
-      "SPY"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-    "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-21T14:37:49+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
-    "url": "https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-21T14:15:01+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Duke signs jersey patch deal with AI startup Serval",
-    "url": "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-21T14:00:02+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-    "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-21T12:26:24+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
-    "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-21T10:29:41+00:00",
-    "related_tickers": [
-      "TLT"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "SpaceX aborts Starship test flight due to fuel leak",
-    "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-20T22:39:30+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Annual defense bill fails for first time in over six decades",
-    "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-20T20:07:09+00:00",
     "related_tickers": [],
     "importance": "LOW"
   }
