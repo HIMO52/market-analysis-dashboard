@@ -1,5 +1,114 @@
 [
   {
+    "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+    "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-24T16:55:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Cyberattacks are driving the next big AI trade",
+    "url": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-24T16:45:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+    "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-24T16:44:04+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+    "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-24T16:34:28+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Business is booming in the year-round Christmas town",
+    "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-24T16:08:01+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+    "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-24T16:04:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-24T16:00:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+    "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-24T15:50:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+    "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-24T14:18:35+00:00",
+    "related_tickers": [
+      "XLC"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+    "url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-24T13:15:01+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+    "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-24T06:41:17+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+    "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-24T06:07:43+00:00",
+    "related_tickers": [
+      "XLF",
+      "XLE"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+    "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-24T06:00:02+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
     "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
     "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -148,117 +257,5 @@
     "published_at": "2026-12-23T17:17:00+00:00",
     "related_tickers": [],
     "importance": "MEDIUM"
-  },
-  {
-    "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
-    "url": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-23T17:12:00+00:00",
-    "related_tickers": [
-      "XLK"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
-    "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-23T17:10:51+00:00",
-    "related_tickers": [
-      "TLT"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-    "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-23T17:10:38+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
-    "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-23T16:59:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "AI is hungry for energy and debt — and individual investors could help feed it in 2027",
-    "url": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-23T16:55:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-    "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-23T16:40:33+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
-    "url": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-23T16:35:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
-    "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-23T16:30:04+00:00",
-    "related_tickers": [
-      "XLF"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-    "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-23T16:23:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
-    "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-23T16:22:33+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-    "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-23T15:16:06+00:00",
-    "related_tickers": [
-      "TLT"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Republicans are losing faith in the economy under Trump, surveys show",
-    "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-23T15:03:18+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
-    "url": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-23T14:34:02+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
   }
 ]
