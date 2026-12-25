@@ -1,5 +1,31 @@
 [
   {
+    "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+    "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-25T12:00:01+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
+    "url": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-25T10:05:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+    "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-25T02:26:05+00:00",
+    "related_tickers": [
+      "XLB"
+    ],
+    "importance": "LOW"
+  },
+  {
     "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
     "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
     "source": "CNBC Top News",
@@ -228,34 +254,6 @@
     "source": "MarketWatch Top Stories",
     "published_at": "2026-12-23T21:04:00+00:00",
     "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-    "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-23T21:02:02+00:00",
-    "related_tickers": [],
-    "importance": "HIGH"
-  },
-  {
-    "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
-    "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-23T20:23:56+00:00",
-    "related_tickers": [
-      "GLD"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "We're scooping up more of this unloved consumer staples stock",
-    "url": "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-23T17:47:23+00:00",
-    "related_tickers": [
-      "XLP"
-    ],
     "importance": "LOW"
   }
 ]
