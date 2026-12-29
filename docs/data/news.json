@@ -1,5 +1,21 @@
 [
   {
+    "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+    "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-29T03:44:43+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+    "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-29T02:39:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
     "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
     "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
     "source": "CNBC Top News",
@@ -235,26 +251,6 @@
     "source": "MarketWatch Top Stories",
     "published_at": "2026-12-25T10:05:00+00:00",
     "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-    "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-25T02:26:05+00:00",
-    "related_tickers": [
-      "XLB"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-    "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-25T00:22:25+00:00",
-    "related_tickers": [
-      "XLF"
-    ],
     "importance": "LOW"
   }
 ]
