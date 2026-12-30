@@ -1,5 +1,75 @@
 [
   {
+    "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+    "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-30T01:46:12+00:00",
+    "related_tickers": [
+      "XLF"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+    "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-30T01:45:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+    "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-30T01:33:00+00:00",
+    "related_tickers": [
+      "SPY"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+    "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-29T23:59:49+00:00",
+    "related_tickers": [
+      "SPY"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+    "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-29T23:11:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+    "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-29T21:31:47+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+    "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-29T19:27:36+00:00",
+    "related_tickers": [],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+    "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-29T18:43:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
     "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
     "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
     "source": "CNBC Top News",
@@ -178,73 +248,5 @@
     "published_at": "2026-12-28T20:55:00+00:00",
     "related_tickers": [],
     "importance": "MEDIUM"
-  },
-  {
-    "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
-    "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-28T20:02:19+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "The housing market is still struggling, but prices keep rising. Here's why",
-    "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-28T19:56:55+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-    "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-28T19:49:20+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
-    "url": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-28T19:31:00+00:00",
-    "related_tickers": [
-      "SPY"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-    "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-28T19:00:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-    "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-28T18:31:18+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
-    "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-28T18:13:00+00:00",
-    "related_tickers": [
-      "SMH"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-    "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-28T18:11:48+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
   }
 ]
