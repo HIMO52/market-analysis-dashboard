@@ -1,5 +1,89 @@
 [
   {
+    "title": "China's factory activity contracts for a third straight month",
+    "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-31T01:38:29+00:00",
+    "related_tickers": [],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+    "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-31T00:24:13+00:00",
+    "related_tickers": [
+      "GLD"
+    ],
+    "importance": "LOW"
+  },
+  {
+    "title": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+    "url": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-31T00:22:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+    "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-30T23:13:14+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+    "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-30T22:42:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+    "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-30T20:21:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+    "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-30T20:11:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Prediction market traders are split on rate outlook for 2027",
+    "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-30T19:47:49+00:00",
+    "related_tickers": [],
+    "importance": "MEDIUM"
+  },
+  {
+    "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+    "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+    "source": "CNBC Top News",
+    "published_at": "2026-12-30T19:43:26+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+    "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2026-12-30T19:41:00+00:00",
+    "related_tickers": [
+      "TLT"
+    ],
+    "importance": "LOW"
+  },
+  {
     "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
     "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
     "source": "CNBC Top News",
@@ -168,92 +252,6 @@
     "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
     "source": "CNBC Top News",
     "published_at": "2026-12-30T06:44:35+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-    "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-30T01:46:12+00:00",
-    "related_tickers": [
-      "XLF"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-    "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-30T01:45:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-    "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-30T01:33:00+00:00",
-    "related_tickers": [
-      "SPY"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-    "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-29T23:59:49+00:00",
-    "related_tickers": [
-      "SPY"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-    "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-29T23:11:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-    "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-29T22:24:58+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-    "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-29T21:31:47+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
-    "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-29T19:27:36+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
-  },
-  {
-    "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-    "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-29T18:43:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-    "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-29T18:28:32+00:00",
     "related_tickers": [],
     "importance": "LOW"
   }
