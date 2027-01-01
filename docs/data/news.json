@@ -1,5 +1,45 @@
 [
   {
+    "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+    "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2027-01-01T18:04:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+    "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2027-01-01T18:04:00+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+    "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+    "source": "CNBC Top News",
+    "published_at": "2027-01-01T17:22:10+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+    "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+    "source": "CNBC Top News",
+    "published_at": "2027-01-01T08:05:30+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+    "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+    "source": "CNBC Top News",
+    "published_at": "2027-01-01T05:01:01+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
     "title": "Trump hikes Canada auto tariffs to 35%",
     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
     "source": "CNBC Top News",
@@ -207,47 +247,5 @@
     "published_at": "2026-12-31T01:38:29+00:00",
     "related_tickers": [],
     "importance": "MEDIUM"
-  },
-  {
-    "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
-    "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-31T00:24:13+00:00",
-    "related_tickers": [
-      "GLD"
-    ],
-    "importance": "LOW"
-  },
-  {
-    "title": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-    "url": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-31T00:22:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-    "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-30T23:13:14+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-    "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-30T22:42:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
-    "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
-    "source": "MarketWatch Top Stories",
-    "published_at": "2026-12-30T20:21:00+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
   }
 ]
