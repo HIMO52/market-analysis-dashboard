@@ -1,5 +1,24 @@
 [
   {
+    "title": "Trump says the U.S. has launched airstrikes against Iran",
+    "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+    "source": "CNBC Top News",
+    "published_at": "2027-01-02T01:47:44+00:00",
+    "related_tickers": [],
+    "importance": "LOW"
+  },
+  {
+    "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+    "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+    "source": "MarketWatch Top Stories",
+    "published_at": "2027-01-02T01:16:00+00:00",
+    "related_tickers": [
+      "XLE",
+      "USO"
+    ],
+    "importance": "LOW"
+  },
+  {
     "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
     "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
     "source": "MarketWatch Top Stories",
@@ -231,21 +250,5 @@
       "XLV"
     ],
     "importance": "LOW"
-  },
-  {
-    "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-    "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-31T03:26:20+00:00",
-    "related_tickers": [],
-    "importance": "LOW"
-  },
-  {
-    "title": "China's factory activity contracts for a third straight month",
-    "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-    "source": "CNBC Top News",
-    "published_at": "2026-12-31T01:38:29+00:00",
-    "related_tickers": [],
-    "importance": "MEDIUM"
   }
 ]
